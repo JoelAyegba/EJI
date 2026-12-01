@@ -123,7 +123,7 @@ The work has moved from preparation to practice. And for Youth Justice Watch, th
     date: 'December 1, 2026',
     readTime: '4 min read',
     imageUrl: '/images/youth-justice-watch/image1.jpg',
-    category: 'Blog posts',
+    category: 'Trial Watch',
     contentHTML: `
 <h4 class="font-sans text-xl sm:text-2xl font-black text-slate-900 mt-16 mb-8 ml-4 sm:ml-8 border-l-4 border-advocacy-gold pl-4"><strong class="font-bold text-slate-900">Youth Justice Watch Moves from Training to Action as Fellows Commence Court Monitoring Across the FCT</strong></h4>
 <p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Following a two-day capacity-building programme, four Youth Justice Watch fellows have commenced structured monitoring of Magistrates’ Courts across the Federal Capital Territory, Abuja. The exercise, which began on 23 November 2026, will run until 12 December 2026.</p>
