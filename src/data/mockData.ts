@@ -73,6 +73,86 @@ export const focusAreas: FocusArea[] = [
 
 export const newsArticles: NewsArticle[] = [
   {
+    id: 'news-9',
+    title: "Youth Justice Watch Moves from Training to Action as Fellows Commence Court Monitoring Across the FCT",
+    excerpt: "Following a two-day capacity-building programme, four Youth Justice Watch fellows have commenced structured monitoring of Magistrates’ Courts across the Federal Capital Territory, Abuja. The exercise, which began on 23 November 2026, will run until 12 December 2026.",
+    content: `Youth Justice Watch Moves from Training to Action as Fellows Commence Court Monitoring Across the FCT
+
+Following a two-day capacity-building programme, four Youth Justice Watch fellows have commenced structured monitoring of Magistrates’ Courts across the Federal Capital Territory, Abuja. The exercise, which began on 23 November 2026, will run until 12 December 2026.
+
+Youth Justice Watch is a pilot project under Equal Justice Initiative’s Trial Watch Programme aimed at justice sector accountability, capacity building and promoting balanced knowledge of the criminal trial processes.
+
+The journey from understanding the justice system to actively observing its processes has begun for the fellows of Youth Justice Watch, an initiative of Equal Justice Initiative (EJI) designed to strengthen youth participation in justice monitoring, accountability and reform.
+
+The commencement of court monitoring follows the successful completion of a two-day capacity-building training organised to prepare selected fellows for the responsibilities of observing, understanding and documenting court proceedings.
+
+Building the Knowledge and Skills for Justice Monitoring
+
+The training brought together five facilitators who delivered sessions covering essential areas of justice administration and responsible reporting.
+
+Key areas of learning included law, ethics, privacy, understanding criminal trial proceedings and justice reporting. These sessions were delivered by Bernard Daniel, ED Equal Justice Initiative. Nmwaret Dimas, Legal Associate at Citizens’ Gavel. Abdullahi Tijani, Managing Editor, The Liberalist Centre. Goodness James, Founder Project 29 Foundation. And Cynthia Chukwu, Human Rights Lawyer. The training was designed to provide fellows with a foundational understanding of the legal and ethical considerations involved in observing court proceedings and documenting justice-related information.
+
+Recognising that effective court monitoring requires more than theoretical knowledge, the programme incorporated practical simulation exercises. These sessions allowed fellows to engage with simulated courtroom situations, apply the concepts introduced during the training and develop a better appreciation of the procedures, responsibilities and professional boundaries involved in justice monitoring.
+
+The practical component was particularly important in preparing participants for the realities of courtroom observation, where accuracy, objectivity, confidentiality and respect for judicial processes are essential.
+
+From the Training Room to the Magistrates’ Courts
+
+With the completion of the training, four fellows have now transitioned into the field.
+
+On Monday, 23 November 2026, the fellows commenced court monitoring across selected Magistrates’ Courts (Life camp, Kubwa, Wuse Zone 6 and Gwagwalada) in the Federal Capital Territory, Abuja. The exercise is scheduled to continue until 12 December 2026.
+
+During this period, fellows will undertake structured observation and documentation of court proceedings, applying the knowledge and ethical principles acquired during their training.
+
+The monitoring exercise is intended to generate informed observations and contribute to a better understanding of how justice is administered at the Magistrates’ Court level.
+
+It also provides an opportunity for young people to engage directly with the justice system, not as passive observers, but as trained participants in a broader effort to promote transparency, accountability and access to justice.
+
+Why Does Youth Justice Watch Matters?
+
+Justice reform requires informed participation, credible information and sustained attention to the institutions responsible for administering justice.
+
+By equipping young people with the knowledge and tools to observe and document judicial processes responsibly, Youth Justice Watch seeks to contribute to a more informed civic conversation about the administration of justice.
+
+The initiative recognises the importance of youth participation in strengthening accountability and building public understanding of the justice system.
+
+As the fellows continue their monitoring activities across the FCT, their observations will form part of the project’s broader effort to support evidence-based engagement with justice administration and reform.
+
+The work has moved from preparation to practice. And for Youth Justice Watch, the courtroom is now the classroom.`,
+    author: 'Bernard Daniel',
+    date: 'December 1, 2026',
+    readTime: '4 min read',
+    imageUrl: '/images/youth-justice-watch/image1.jpg',
+    category: 'Blog posts',
+    contentHTML: `
+<h4 class="font-sans text-xl sm:text-2xl font-black text-slate-900 mt-16 mb-8 ml-4 sm:ml-8 border-l-4 border-advocacy-gold pl-4"><strong class="font-bold text-slate-900">Youth Justice Watch Moves from Training to Action as Fellows Commence Court Monitoring Across the FCT</strong></h4>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Following a two-day capacity-building programme, four Youth Justice Watch fellows have commenced structured monitoring of Magistrates’ Courts across the Federal Capital Territory, Abuja. The exercise, which began on 23 November 2026, will run until 12 December 2026.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Youth Justice Watch is a pilot project under Equal Justice Initiative’s Trial Watch Programme aimed at justice sector accountability, capacity building and promoting balanced knowledge of the criminal trial processes.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The journey from understanding the justice system to actively observing its processes has begun for the fellows of Youth Justice Watch, an initiative of Equal Justice Initiative (EJI) designed to strengthen youth participation in justice monitoring, accountability and reform.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The commencement of court monitoring follows the successful completion of a two-day capacity-building training organised to prepare selected fellows for the responsibilities of observing, understanding and documenting court proceedings.</p>
+<h4 class="font-sans text-xl sm:text-2xl font-black text-slate-900 mt-16 mb-8 ml-4 sm:ml-8 border-l-4 border-advocacy-gold pl-4"><strong class="font-bold text-slate-900">Building the Knowledge and Skills for Justice Monitoring</strong></h4>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The training brought together five facilitators who delivered sessions covering essential areas of justice administration and responsible reporting.</p>
+<img src="/images/youth-justice-watch/image2.jpg" alt="A facilitator leading a session on communicating justice through storytelling and advocacy during the Youth Justice Watch training" class="my-12 rounded-xl shadow-lg w-full object-cover" />
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Key areas of learning included law, ethics, privacy, understanding criminal trial proceedings and justice reporting. These sessions were delivered by Bernard Daniel, ED Equal Justice Initiative. Nmwaret Dimas, Legal Associate at Citizens’ Gavel. Abdullahi Tijani, Managing Editor, The Liberalist Centre. Goodness James, Founder Project 29 Foundation. And Cynthia Chukwu, Human Rights Lawyer. The training was designed to provide fellows with a foundational understanding of the legal and ethical considerations involved in observing court proceedings and documenting justice-related information.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Recognising that effective court monitoring requires more than theoretical knowledge, the programme incorporated practical simulation exercises. These sessions allowed fellows to engage with simulated courtroom situations, apply the concepts introduced during the training and develop a better appreciation of the procedures, responsibilities and professional boundaries involved in justice monitoring.</p>
+<img src="/images/youth-justice-watch/image3.jpg" alt="Youth Justice Watch fellows taking notes during practical courtroom simulation exercises" class="my-12 rounded-xl shadow-lg w-full object-cover" />
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The practical component was particularly important in preparing participants for the realities of courtroom observation, where accuracy, objectivity, confidentiality and respect for judicial processes are essential.</p>
+<h4 class="font-sans text-xl sm:text-2xl font-black text-slate-900 mt-16 mb-8 ml-4 sm:ml-8 border-l-4 border-advocacy-gold pl-4"><strong class="font-bold text-slate-900">From the Training Room to the Magistrates’ Courts</strong></h4>
+<img src="/images/youth-justice-watch/image4.jpg" alt="The four Youth Justice Watch fellows in Equal Justice Initiative shirts ahead of commencing Magistrates' Court monitoring across the FCT" class="my-12 rounded-xl shadow-lg w-full object-cover" />
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">With the completion of the training, four fellows have now transitioned into the field.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">On Monday, 23 November 2026, the fellows commenced court monitoring across selected Magistrates’ Courts (Life camp, Kubwa, Wuse Zone 6 and Gwagwalada) in the Federal Capital Territory, Abuja. The exercise is scheduled to continue until 12 December 2026.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">During this period, fellows will undertake structured observation and documentation of court proceedings, applying the knowledge and ethical principles acquired during their training.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The monitoring exercise is intended to generate informed observations and contribute to a better understanding of how justice is administered at the Magistrates’ Court level.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">It also provides an opportunity for young people to engage directly with the justice system, not as passive observers, but as trained participants in a broader effort to promote transparency, accountability and access to justice.</p>
+<h4 class="font-sans text-xl sm:text-2xl font-black text-slate-900 mt-16 mb-8 ml-4 sm:ml-8 border-l-4 border-advocacy-gold pl-4"><strong class="font-bold text-slate-900">Why Does Youth Justice Watch Matters?</strong></h4>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Justice reform requires informed participation, credible information and sustained attention to the institutions responsible for administering justice.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">By equipping young people with the knowledge and tools to observe and document judicial processes responsibly, Youth Justice Watch seeks to contribute to a more informed civic conversation about the administration of justice.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The initiative recognises the importance of youth participation in strengthening accountability and building public understanding of the justice system.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">As the fellows continue their monitoring activities across the FCT, their observations will form part of the project’s broader effort to support evidence-based engagement with justice administration and reform.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The work has moved from preparation to practice. And for Youth Justice Watch, the courtroom is now the classroom.</p>
+`
+  },
+  {
     id: 'news-8',
     title: "EJI September 2026 Police Oversight Report: ACJMC Reviews Detainee Cases Across Abuja Police Divisions",
     excerpt: "Equal Justice Initiative (EJI) together with The Administration of Criminal Justice Monitoring Committee (ACJMC), in collaboration with magistrates and other civil society organisations, conducted police oversight visits to several police divisions in Abuja during September 2026. The visits reviewed detainees’ cases, the allegations against them and the directives issued regarding their continued detention, release on bail, transfer for further investigation or arraignment in court.",
