@@ -50,11 +50,11 @@ export const PublicationDetail: React.FC = () => {
         </div>
 
         {/* Cover Image */}
-        <div className="relative h-64 sm:h-96 w-full rounded-2xl overflow-hidden bg-slate-50">
+        <div className={`relative h-64 sm:h-96 w-full rounded-2xl overflow-hidden ${article.imageBgClass ?? 'bg-slate-50'}`}>
           <img
             src={article.imageUrl}
             alt={article.title}
-            className="w-full h-full object-cover object-center"
+            className={`w-full h-full ${article.imageFit === 'contain' ? 'object-contain' : 'object-cover'} object-center`}
           />
         </div>
 

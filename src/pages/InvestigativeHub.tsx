@@ -90,11 +90,11 @@ export const InvestigativeHub: React.FC = () => {
             >
               <div>
                 {/* Image */}
-                <div className="relative h-48 overflow-hidden bg-slate-50">
+                <div className={`relative h-48 overflow-hidden ${article.imageBgClass ?? 'bg-slate-50'}`}>
                   <img
                     src={article.imageUrl}
                     alt={article.title}
-                    className="w-full h-full object-cover object-center group-hover:scale-102 transition-transform duration-500"
+                    className={`w-full h-full ${article.imageFit === 'contain' ? 'object-contain' : 'object-cover'} object-center group-hover:scale-102 transition-transform duration-500`}
                   />
                   <span className="absolute top-4 left-4 bg-white/90 border border-slate-200 text-[10px] text-advocacy-gold uppercase tracking-wider font-bold px-3 py-1 rounded-full">
                     {article.category}

@@ -29,6 +29,8 @@ export interface NewsArticle {
   imageUrl: string;
   category: string;
   contentHTML?: string;
+  imageFit?: 'cover' | 'contain';
+  imageBgClass?: string;
 }
 
 export const focusAreas: FocusArea[] = [
@@ -72,6 +74,97 @@ export const focusAreas: FocusArea[] = [
 
 
 export const newsArticles: NewsArticle[] = [
+  {
+    id: 'news-10',
+    title: "Can Section 174 Become A Constitutional Safeguard for Targeted Journalists facing Criminal Prosecutions?",
+    excerpt: "When investigative reporting brings journalists into conflict with powerful interests, the criminal justice system can become another arena of contestation. In a democracy, the freedom to investigate, question and report on matters of public interest is not merely a privilege enjoyed by journalists. It is an important part of how citizens hold public institutions accountable.",
+    content: `Can Section 174 Become A Constitutional Safeguard for Targeted Journalists facing Criminal Prosecutions?
+
+When investigative reporting brings journalists into conflict with powerful interests, the criminal justice system can become another arena of contestation.
+
+In a democracy, the freedom to investigate, question and report on matters of public interest is not merely a privilege enjoyed by journalists. It is an important part of how citizens hold public institutions accountable.
+
+Yet, there is an important question: what constitutional safeguards exist to ensure that criminal prosecution does not become a tool for discouraging legitimate public-interest journalism?
+
+The recent prosecution of Foundation for Investigative Journalism (FIJ) journalists, Daniel Ojukwu and Fisayo Soyombo, brings this question into focus.
+
+The journalists are facing charges under Section 24 of the Cybercrimes (Prohibition, Prevention, etc.) Act, as amended in 2024, arising from FIJ publications examining alleged irregularities in government-funded projects under Princess Adejoke Orelope-Adefulire, the Office of the Senior Special Assistant to the President on Sustainable Development Goals.
+
+The prosecution alleges that the publications were intended to harass the public official concerned and place her in fear of death, violence or bodily harm. Both journalists have pleaded not guilty.
+
+Beyond the allegations and the legal arguments that will eventually be determined by the court, the case raises a broader question about the relationship between cybercrime legislation, freedom of expression and accountability journalism.
+
+It is against this background that Section 174 of the Constitution of the Federal Republic of Nigeria deserves renewed attention.
+
+Under Section 174(1)(c), the Attorney-General of the Federation (AGF) has the constitutional authority to discontinue criminal proceedings at any stage before judgment, whether those proceedings were instituted by the Attorney-General or another authority or person. This power is commonly known as nolle prosequi, a Latin expression meaning “I do not wish to proceed with the prosecution.”
+
+Importantly, this is not merely a theoretical constitutional provision. The Supreme Court has clarified its operation in Audu v. Attorney-General of the Federation (2013) 8 NWLR (Pt. 1355) 175. In the judgment, Rhodes-Vivour, JSC, explained that the Attorney-General may enter a nolle prosequi at any stage of criminal proceedings before judgment, either by informing the court orally or through an appropriate process. Once the notice is brought to the attention of the presiding judge, the accused person must be discharged from the charge concerned.
+
+The Supreme Court further established that a judge before whom a nolle prosequi is entered has no authority to demand an explanation from the Attorney-General as to why the power was exercised. In other words, the court cannot interrogate the Attorney-General’s reasons for invoking this constitutional discretion.
+
+This interpretation demonstrates the considerable weight the Constitution places on the office of the Attorney-General in the administration of criminal justice. However, that discretion must be understood alongside Section 174(3), which requires the Attorney-General, in exercising these powers, to have regard to three considerations: public interest, the interest of justice and the need to prevent abuse of legal process.
+
+These are particularly important considerations in cases involving journalists and citizens whose activities expose possible wrongdoing in public institutions.
+
+The Attorney-General is not simply the government’s principal legal representative. The office carries a constitutional responsibility that extends to the administration of justice and the protection of the public interest. The interests of government officials, however legitimate, are not necessarily synonymous with the interests of the Nigerian public.
+
+Where a criminal prosecution raises credible concerns about the use of legislation to intimidate journalists, the AGF has an opportunity to examine whether continuing such proceedings genuinely advances justice or risks turning the legal process into an instrument of intimidation.
+
+Similarly, the Nigerian Bar Association whose in part states ‘defending the rule of law, human rights, and the independence of the Bar and Judiciary’ also have core roles to play in ensuring press freedom is not suppressed in our dear democracy
+
+The President of the Nigerian Bar Association (NBA), Oyinkansola Badejo-Okusanya, while speaking on Monday 14th, December, 2026 at the opening of the Federal High Court’s 2026/2027 Legal Year and the 42nd Annual Judges’ Conference in Abuja also raised concerns over the use of Nigeria’s Cybercrimes Act to prosecute journalists and other members of society.
+
+Badejo described the use of the criminal process against journalists for what they published as a matter that has “troubled the Bar and the nation” in recent years.
+
+This is not to suggest that journalists should be exempt from the law. Investigative reporting must still meet standards of accuracy, fairness, responsible sourcing and respect for individual rights. Public office holders must equally retain the right to seek legal remedies where they have suffered genuine unlawful harm.
+
+But there is an important distinction between holding journalists accountable for demonstrable unlawful conduct and pursuing criminal proceedings in circumstances that could discourage legitimate scrutiny of public affairs.
+
+The implications extend beyond the journalists standing before the court. When publishing an investigation can result in arrest, detention, criminal charges and the prospect of imprisonment, other journalists may think twice before pursuing similar stories. Citizens who share information about suspected corruption may equally become reluctant to speak. The resulting silence may leave public institutions with less scrutiny and citizens with fewer means of demanding accountability.
+
+This is where Section 174 becomes particularly relevant. Attorney-General Lateef Fagbemi has the constitutional discretion to examine whether the continued prosecution of cases of this nature serves the public interest, advances justice or risks perpetuating an abuse of legal process.
+
+Nolle prosequi should not be understood as a favour to journalists or an endorsement of every claim made in their publications. Rather, it is a constitutional instrument for ensuring that the machinery of criminal justice is not pursued at the expense of justice itself.
+
+Ultimately, the public interest is larger than the reputation of any individual office holder or institution. It includes the right of citizens to know how public resources are managed, the ability of journalists to investigate matters of public concern, and the freedom to question those entrusted with public responsibilities.
+
+Bernard Daniel is a Nigeria human rights lawyer and journalist advancing access to justice, rule of law and social accountability through the integration of law and media.`,
+    author: 'Bernard Daniel',
+    date: 'December 18, 2026',
+    readTime: '7 min read',
+    imageUrl: '/images/section-174-cfrn/image1.jpg',
+    imageFit: 'contain',
+    imageBgClass: 'bg-gradient-to-r from-[#c7beb0] via-[#cfc5b6] to-[#d7cbba]',
+    category: 'Blog posts',
+    contentHTML: `
+<h4 class="font-sans text-xl sm:text-2xl font-black text-slate-900 mt-16 mb-8 ml-4 sm:ml-8 border-l-4 border-advocacy-gold pl-4"><strong class="font-bold text-slate-900">Can Section 174 Become A Constitutional Safeguard for Targeted Journalists facing Criminal Prosecutions?</strong></h4>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700"><em>When</em> investigative reporting brings journalists into conflict with powerful interests, the criminal justice system can become another arena of contestation.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">In a democracy, the freedom to investigate, question and report on matters of public interest is not merely a privilege enjoyed by journalists. It is an important part of how citizens hold public institutions accountable.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Yet, there is an important question: what constitutional safeguards exist to ensure that criminal prosecution does not become a tool for discouraging legitimate public-interest journalism?</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The <a href="https://www.premiumtimesng.com/opinion/929595-daniel-ojukwu-and-fisayo-soyombo-justice-deferred-bail-presumption-of-innocence-and-a-dangerous-precedent-by-olufunke-adeoye.html" target="_blank" rel="noopener noreferrer" class="text-advocacy-gold underline decoration-advocacy-gold/40 underline-offset-2 hover:decoration-advocacy-gold transition-colors">recent</a> prosecution of Foundation for Investigative Journalism (FIJ) journalists, Daniel Ojukwu and Fisayo Soyombo, brings this question into focus.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The journalists are facing charges under Section 24 of the Cybercrimes (Prohibition, Prevention, etc.) Act, as amended in 2024, arising from FIJ publications examining alleged irregularities in government-funded projects under Princess Adejoke Orelope-Adefulire, the Office of the Senior Special Assistant to the President on Sustainable Development Goals.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The prosecution alleges that the publications were intended to harass the public official concerned and place her in fear of death, violence or bodily harm. Both journalists have pleaded not guilty.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Beyond the allegations and the legal arguments that will eventually be determined by the court, the case raises a broader question about the relationship between cybercrime legislation, freedom of expression and accountability journalism.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">It is against this background that Section 174 of the Constitution of the Federal Republic of Nigeria deserves renewed attention.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Under Section 174(1)(c), the Attorney-General of the Federation (AGF) has the constitutional authority to discontinue criminal proceedings at any stage before judgment, whether those proceedings were instituted by the Attorney-General or another authority or person. This power is commonly known as <em>nolle prosequi</em>, a Latin expression meaning “I do not wish to proceed with the prosecution.”</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Importantly, this is not merely a theoretical constitutional provision. The Supreme Court has clarified its operation in <em>Audu v. Attorney-General of the Federation (2013) 8 NWLR (Pt. 1355) 175</em>. In the judgment, Rhodes-Vivour, JSC, explained that the Attorney-General may enter a nolle prosequi at any stage of criminal proceedings before judgment, either by informing the court orally or through an appropriate process. Once the notice is brought to the attention of the presiding judge, the accused person must be discharged from the charge concerned.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The Supreme Court further established that a judge before whom a nolle prosequi is entered has no authority to demand an explanation from the Attorney-General as to why the power was exercised. In other words, the court cannot interrogate the Attorney-General’s reasons for invoking this constitutional discretion.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">This interpretation demonstrates the considerable weight the Constitution places on the office of the Attorney-General in the administration of criminal justice. However, that discretion must be understood alongside Section 174(3), which requires the Attorney-General, in exercising these powers, to have regard to three considerations: public interest, the interest of justice and the need to prevent abuse of legal process.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">These are particularly important considerations in cases involving journalists and citizens whose activities expose possible wrongdoing in public institutions.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The Attorney-General is not simply the government’s principal legal representative. The office carries a constitutional responsibility that extends to the administration of justice and the protection of the public interest. The interests of government officials, however legitimate, are not necessarily synonymous with the interests of the Nigerian public.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Where a criminal prosecution raises credible concerns about the use of legislation to intimidate journalists, the AGF has an opportunity to examine whether continuing such proceedings genuinely advances justice or risks turning the legal process into an instrument of intimidation.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Similarly, the Nigerian Bar Association whose in part states ‘defending the rule of law, human rights, and the independence of the Bar and Judiciary’ also have core roles to play in ensuring press freedom is not suppressed in our dear democracy</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The President of the Nigerian Bar Association (NBA), Oyinkansola Badejo-Okusanya, while <a href="https://www.premiumtimesng.com/news/headlines/932444-nba-president-raises-concerns-over-use-of-cybercrimes-act-against-journalists-nigerians.html" target="_blank" rel="noopener noreferrer" class="text-advocacy-gold underline decoration-advocacy-gold/40 underline-offset-2 hover:decoration-advocacy-gold transition-colors">speaking</a> on Monday 14th, December, 2026 at the opening of the Federal High Court’s 2026/2027 Legal Year and the 42nd Annual Judges’ Conference in Abuja also raised concerns over the use of Nigeria’s Cybercrimes Act to prosecute journalists and other members of society.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Badejo described the use of the criminal process against journalists for what they published as a matter that has “troubled the Bar and the nation” in recent years.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">This is not to suggest that journalists should be exempt from the law. Investigative reporting must still meet standards of accuracy, fairness, responsible sourcing and respect for individual rights. Public office holders must equally retain the right to seek legal remedies where they have suffered genuine unlawful harm.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">But there is an important distinction between holding journalists accountable for demonstrable unlawful conduct and pursuing criminal proceedings in circumstances that could discourage legitimate scrutiny of public affairs.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">The implications extend beyond the journalists standing before the court. When publishing an investigation can result in arrest, detention, criminal charges and the prospect of imprisonment, other journalists may think twice before pursuing similar stories. Citizens who share information about suspected corruption may equally become reluctant to speak. The resulting silence may leave public institutions with less scrutiny and citizens with fewer means of demanding accountability.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">This is where Section 174 becomes particularly relevant. Attorney-General Lateef Fagbemi has the constitutional discretion to examine whether the continued prosecution of cases of this nature serves the public interest, advances justice or risks perpetuating an abuse of legal process.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700"><em>Nolle prosequi</em> should not be understood as a favour to journalists or an endorsement of every claim made in their publications. Rather, it is a constitutional instrument for ensuring that the machinery of criminal justice is not pursued at the expense of justice itself.</p>
+<p class="mb-6 md:mb-8 text-base md:text-lg leading-relaxed text-slate-700">Ultimately, the public interest is larger than the reputation of any individual office holder or institution. It includes the right of citizens to know how public resources are managed, the ability of journalists to investigate matters of public concern, and the freedom to question those entrusted with public responsibilities.</p>
+<p class="mt-14 pt-6 border-t border-slate-200 text-sm italic text-slate-500"><em>Bernard Daniel is a Nigeria human rights lawyer and journalist advancing access to justice, rule of law and social accountability through the integration of law and media.</em></p>
+`
+  },
   {
     id: 'news-9',
     title: "Youth Justice Watch Moves from Training to Action as Fellows Commence Court Monitoring Across the FCT",
